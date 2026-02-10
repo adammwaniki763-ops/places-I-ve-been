@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE PLACES IVE BEEN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>THE PLACES IVE BEEN</h1>
+    <div class="gallery">
+        <p> <em> <h2> Here are some places Ive been to or visited:</h2></em></p>
+ 
+        <form id="place-form">
+            <input type="text" id="Country" placeholder="Enter the country" required> >
+            <input type="text" id="Landmark" placeholder="Enter the landmark" required> >
+            <input type="text" id="Description" placeholder="Enter a description" required> >
+            <input type="text" id="TimeofYear" placeholder="Enter the Time of Year" required> >
+            <button type="submit">Add Place</button>
+        
+        </form>
+
+        <div id="places-list">
+            <h2>My Visited Places</h2>
+            <ul id="places-list"></ul>
+            <div id="place-details"></div>
+            
+            
+            
+        </div>
+        <script src="index.js"></script>
+        <script src="src/places.js"></script>
+    </div>
+</body>
+</html>
